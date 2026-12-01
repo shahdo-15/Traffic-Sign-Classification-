@@ -1,7 +1,6 @@
 # Traffic-Sign-Classification-
 Importing Libraries
 
-
 Imported standard utilities and data libraries (os, numpy, pandas), image processing (PIL), plotting (matplotlib), data splitting and evaluation metrics (sklearn), and deep learning modules (tensorflow, keras).
 
 Mounting Google Drive and Loading Image DataMounted Google Drive to access the training directory (/content/drive/MyDrive/Colab Notebooks/Train).Iterated through all 43 class folders (0 to 42), resized every image to $30 \times 30$ pixels, converted images into NumPy arrays, and collected their corresponding labels.Loaded 30,072 RGB images with shape (30, 30, 3).
